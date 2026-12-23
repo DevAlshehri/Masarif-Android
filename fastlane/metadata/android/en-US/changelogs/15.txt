@@ -1,0 +1,6 @@
+• Redesigned Android/X-style Settings hub with dedicated sub-pages and live search inside Merchant Rules
+• Added 5-step interactive Quick Guide tutorial for new users (replayable from Settings)
+• Added full JSON Backup & Restore for all sorted merchants, rules, manual edits, salary patterns, budgets, and settings
+• Added user-defined Salary SMS auto-recognition, business/client/store Income Sources, and optional Salary Cycle vs. Calendar Month
+• Upgraded smart deduplication for paired own-account transfers and duplicate internal transfer alerts
+• Bundled Tajawal Bold brand typography and moved the period picker to a sleek strip below the top bar

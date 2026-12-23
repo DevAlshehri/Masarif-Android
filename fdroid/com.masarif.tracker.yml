@@ -1,0 +1,25 @@
+Categories:
+  - Money
+License: MIT
+AuthorName: DevAlshehri
+SourceCode: https://github.com/DevAlshehri/Masarif-Android
+IssueTracker: https://github.com/DevAlshehri/Masarif-Android/issues
+Changelog: https://github.com/DevAlshehri/Masarif-Android/releases
+
+AutoName: Masarif
+
+RepoType: git
+Repo: https://github.com/DevAlshehri/Masarif-Android.git
+
+Builds:
+  - versionName: 1.3.0
+    versionCode: 15
+    commit: v1.3.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.3.0
+CurrentVersionCode: 15

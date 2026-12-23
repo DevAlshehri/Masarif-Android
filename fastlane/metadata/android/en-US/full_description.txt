@@ -1,0 +1,13 @@
+Masarif (مصاريف) is a 100% offline, privacy-first personal finance tracker that reads English and Arabic Saudi & GCC bank SMS messages directly on your phone — with ZERO internet permission.
+
+Key Features:
+• 100% Offline & Private: No internet permission, no accounts, no servers, no trackers. Everything stays in your phone's local SQLite database.
+• Bilingual Saudi & GCC Bank Parser: Supports Al Rajhi Bank, SNB (AlAhli), Alinma, Riyad Bank, SAB, STC Bank, stc pay, urpay, Barq, Tiqmo, Mobily Pay, Albilad, ANB, BSF, ENBD, FAB, QNB, and more.
+• Smart Filtering & Deduplication: Automatically blocks OTP codes, declined swipes, bill due reminders, and third-party biller receipts; merges paired own-account transfers and duplicate bank alerts.
+• Own-Account Transfer Separation: Internal transfers between your own accounts (⇄), credit card settlements, and savings moves are separated from real spending and external transfers.
+• Salary & Income Sources: Designate your Salary SMS once for automatic payday recognition, or add business, store, and client income sources.
+• Optional Salary Cycle: Switch freely between Calendar Month (1st–30th) and Salary Cycle anchored to your exact payday SMS dates.
+• 1-Tap Auto-Learning Categories: Quick-Sort and Transaction Inspector remember merchant rules permanently across past and future SMS.
+• Budgets, Recurring Bills & Balances: Track monthly caps with 80% & 100% alerts, recurring subscriptions, and latest bank balances.
+• Full JSON Backup & Restore + Excel CSV Export: Export and restore all learned merchant rules, manual edits, salary patterns, budgets, and settings anytime.
+• Native Arabic RTL & English UI with a 5-step Quick Guide.
