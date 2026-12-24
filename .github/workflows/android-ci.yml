@@ -30,20 +30,18 @@ jobs:
       - name: Run unit tests
         run: ./gradlew testDebugUnitTest --no-daemon
 
-      - name: Decode release keystore (when signing secrets are available)
-        if: ${{ secrets.KEYSTORE_BASE64 != '' }}
+      - name: Build release APK (signed when secrets are configured)
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
-        run: |
-          echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/masarif-release.jks"
-
-      - name: Build release APK
-        env:
-          KEYSTORE_FILE: ${{ secrets.KEYSTORE_BASE64 != '' && format('{0}/masarif-release.jks', runner.temp) || '' }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: ./gradlew assembleRelease --no-daemon
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/masarif-release.jks"
+            export KEYSTORE_FILE="$RUNNER_TEMP/masarif-release.jks"
+          fi
+          ./gradlew assembleRelease --no-daemon
 
       - name: Prepare release artifact
         id: prep
